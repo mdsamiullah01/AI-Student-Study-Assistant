@@ -1,0 +1,11 @@
+{
+  "name": "study-assistant-client",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-Based Student Study Assistant - static SPA (Sneat Bootstrap 5 template + vanilla JavaScript)",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "start": "node -e \"console.log('The client has no build step. Run the server instead: cd ../server && npm run dev')\""
+  }
+}
